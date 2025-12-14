@@ -1,0 +1,11 @@
+import javax.swing.JOptionPane;
+public class TestJava02 {
+    public static void main (String[] args){
+        JOptionPane.showMessageDialog(parentComponent:null,message:"hello \n Information Technology");
+        JOptionPane.showMessageDialog(parentComponent:null,message:"tast1 \naaa ");
+        
+    }
+
+
+    
+}
